@@ -3,7 +3,10 @@
         System.out.println("Base unit deploying");
     }
 
-    public void displayDetails() {
+     public Unit() {
+        System.out.println("New Unit Constructor");
+     }
+     public void displayDetails() {
         System.out.println("Displaying default unit details");
     }
     public void displayDetails(String message) {
